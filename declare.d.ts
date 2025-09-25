@@ -8,3 +8,6 @@ declare module '*.svg' {
     >
     export default ReactComponent
 }
+
+declare module '*.css'
+declare module '*.scss'

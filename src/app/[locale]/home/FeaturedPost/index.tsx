@@ -22,7 +22,7 @@ export const FeaturedPost = () => {
     const t = useTranslations('HomePage')
 
     const handleClickReadMore = () => {
-        router.push(`${Paths.BlogPost}/${id}`)
+        router.push(`${Paths.BlogPost}`)
     }
 
     const handleClikcPostCard = (id: string) => {

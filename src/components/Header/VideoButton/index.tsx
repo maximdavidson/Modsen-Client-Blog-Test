@@ -26,7 +26,10 @@ const VideoButton = () => {
             {isVideoOpen && (
                 <Modal onCloseModal={handleClickVideoButton}>
                     <video controls autoPlay className={styles.video}>
-                        <source src="/video/modsenIntro.mp4" type="video/mp4" />
+                        <source
+                            src="/video/wrongFileName.mp4"
+                            type="video/mp4"
+                        />
                     </video>
                 </Modal>
             )}

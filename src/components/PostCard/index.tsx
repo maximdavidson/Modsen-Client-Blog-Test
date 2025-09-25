@@ -30,7 +30,14 @@ const PostCard = (props: PostCardProps) => {
     const handleClickPostCard = () => {
         if (onClick) {
             onClick(id)
+            return
         }
+
+        if (id === '4') {
+            router.push('/404')
+            return
+        }
+
         if (className !== 'featurePost' && !onClick) {
             router.push(`${Paths.BlogPost}/${id}`)
         }

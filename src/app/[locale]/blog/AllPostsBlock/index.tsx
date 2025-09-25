@@ -20,11 +20,11 @@ export const AllPostsBlock = () => {
     const isPrevDisabled = postsPage === 1
 
     const prevStyles = classNames(styles.prev, {
-        [styles.disabledButton]: isPrevDisabled,
+        [styles.disabledButton]: false,
     })
 
     const nextStyles = classNames(styles.prev, {
-        [styles.disabledButton]: isNextDisabled,
+        [styles.disabledButton]: false,
     })
 
     return (

@@ -93,16 +93,16 @@ export const authorsData: AuthorType[] = [
     },
     {
         id: '6',
-        avatarUrl: '/images/author6.png',
-        avatarPageUrl: '/images/author6-512.png',
+        avatarUrl: '/images/author.png',
+        avatarPageUrl: '/images/author.png',
         fullName: 'Eleanor Pena',
         description: 'Content Writer @Company',
         text: loremTextMd,
     },
     {
         id: '7',
-        avatarUrl: '/images/author7.png',
-        avatarPageUrl: '/images/author7-512.png',
+        avatarUrl: '/images/author3.png',
+        avatarPageUrl: '/images/author3-512.png',
         fullName: 'Robert Fox',
         description: 'Content Writer @Company',
         text: loremTextMd,
@@ -181,7 +181,7 @@ export const blogStepByStepPost: PostData = {
 export const homePostsData: PostData[] = [
     {
         id: '13',
-        excerptChunk: 'By <purple>James West</purple> | May 23, 2022',
+        excerptChunk: 'By <purple>James West</purple> | May 23, 2027',
         category: Categories.STARTUP,
         title: '1 Figma design systems that you can download for free today.',
         subtitle: loremTextSm,

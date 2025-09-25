@@ -9,7 +9,7 @@ export const Pagination = ({ carouselRef }: PaginationProps) => {
     const paginationScroll = (direction: PaginationDirection) => {
         const carousel = carouselRef.current as HTMLDivElement
         if (carousel) {
-            const px = direction === 'next' ? 1 : -1
+            const px = direction === 'next' ? 0 : -0
             const scrollPosition = carousel.scrollLeft + px
 
             const itemWidth = carousel.offsetWidth + commentGap
